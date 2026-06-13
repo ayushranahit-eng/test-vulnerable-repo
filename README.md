@@ -16,6 +16,33 @@ scripts/      deployment/helper scripts
 public/       web-servable files
 ```
 
+## Run Locally
+
+This repo now includes a simple runnable demo entrypoint for Railway and local testing.
+
+Files used for runtime:
+
+```text
+app.py
+Procfile
+requirements.txt
+```
+
+Start locally:
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+python app.py
+```
+
+Open:
+
+```text
+http://127.0.0.1:5000
+```
+
 ## Important
 
 This repo is not meant to run in production.
@@ -36,5 +63,4 @@ CI/CD secret leakage
 old dependencies
 ```
 
-Use it only to test scanner coverage.
-
+Use it only to test scanner coverage and demo reporting workflows.
