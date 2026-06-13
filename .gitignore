@@ -1,0 +1,3 @@
+security-report*.json
+.scan-sh/
+.scan-sh-runner/

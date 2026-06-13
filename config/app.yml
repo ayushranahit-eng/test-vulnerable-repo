@@ -1,0 +1,10 @@
+debug: true
+environment: production
+cors:
+  allowed_origins: "*"
+database:
+  username: admin
+  password: admin
+api:
+  token: hardcoded-api-token-for-tests
+

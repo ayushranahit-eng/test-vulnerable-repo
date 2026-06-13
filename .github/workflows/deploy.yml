@@ -1,0 +1,10 @@
+name: deploy
+on: [push, pull_request_target]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "AWS_SECRET_ACCESS_KEY=AWS_SECRET_ACCESS_KEY_PLACEHOLDER_FOR_TESTS"
+      - run: echo "API_TOKEN=API_TOKEN_PLACEHOLDER_FOR_TESTS"
+

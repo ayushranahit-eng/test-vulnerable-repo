@@ -1,0 +1,6 @@
+{
+  "name": "public-manifest",
+  "dependencies": {
+    "jquery": "1.12.4"
+  }
+}
